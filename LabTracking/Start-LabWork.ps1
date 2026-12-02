@@ -1,6 +1,6 @@
 # Start-LabWork.ps1
 
-$LabName = Read-Host "Lab Name"
+$LabName = Read-Host "File Name"
 
 $ActivityType = Read-Host @"
 Activity Type:
@@ -28,11 +28,12 @@ if (($labclass -as [int]) -lt 1 -or ($labclass -as [int]) -gt $labclassnames.cou
     return
 }
 
-$labclassname = $labclassnames[$labclass - 1]
+$labclassname = $labclassnames[$labclass - 1].Name
 
 Write-host "Selected lab class name: $labclassname"
 
 $Session = @{
+    ClassName    = $labclassname
     LabName      = $LabName
     ActivityType = $ActivityType.ToUpper()
     StartTime    = Get-Date
@@ -44,6 +45,7 @@ $Session |
 
 Write-Host ""
 Write-Host "Started:"
-Write-Host "Lab: $LabName"
+Write-Host "Class: $labclassname"
+Write-Host "File: $LabName"
 Write-Host "Activity: $ActivityType"
 Write-Host "Time: $(Get-Date)"

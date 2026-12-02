@@ -27,11 +27,12 @@ $CsvFile = "$PSScriptRoot\LabTime.csv"
 
 if (-not (Test-Path $CsvFile))
 {
-    "Date,LabName,ActivityType,StartTime,EndTime,Hours,Notes" |
+    "Date,Class,FileName,ActivityType,StartTime,EndTime,Hours,Notes" |
         Out-File $CsvFile
 }
 
 "$($StartTime.ToString('yyyy-MM-dd'))," +
+"$($Session.ClassName)," +
 "$($Session.LabName)," +
 "$($Session.ActivityType)," +
 "$($StartTime)," +
@@ -46,6 +47,7 @@ $ChangeLog = "$PSScriptRoot\ChangeLog.md"
 
 ## $($StartTime.ToString('yyyy-MM-dd'))
 
+### $($Session.ClassName)
 ### $($Session.LabName)
 
 Activity: $($Session.ActivityType)
@@ -65,7 +67,8 @@ Remove-Item $SessionFile -Force
 
 Write-Host ""
 Write-Host "Session Logged"
-Write-Host "Lab: $($Session.LabName)"
+Write-Host "Class: $($Session.ClassName)"
+Write-Host "File: $($Session.LabName)"
 Write-Host "Activity: $($Session.ActivityType)"
 Write-Host "Hours: $Hours"
 
@@ -75,6 +78,7 @@ $README = "$PSScriptRoot\..\README.md"
 
 ## $($StartTime.ToString('yyyy-MM-dd'))
 
+### $($Session.ClassName)
 ### $($Session.LabName)
 
 Activity: $($Session.ActivityType)
