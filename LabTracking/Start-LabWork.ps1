@@ -13,6 +13,25 @@ TEST
 Enter Activity Type
 "@
 
+$labclassnames = Get-childitem "$PSScriptRoot\.." -Directory -Exclude "LabTracking"| sort-object Name
+
+Write-Host "Available Class Names:"
+
+for ($i = 0; $i -lt $labclassnames.count; $i++){
+    Write-Host "[$($i + 1)] $($labclassnames[$i].Name)"
+}
+
+$LabClass = Read-host "`nSelect a Lab Class Name"
+
+if (($labclass -as [int]) -lt 1 -or ($labclass -as [int]) -gt $labclassnames.count) {
+    Write-Error "Invalid Selection."
+    return
+}
+
+$labclassname = $labclassnames[$labclass - 1]
+
+Write-host "Selected lab class name: $labclassname"
+
 $Session = @{
     LabName      = $LabName
     ActivityType = $ActivityType.ToUpper()
