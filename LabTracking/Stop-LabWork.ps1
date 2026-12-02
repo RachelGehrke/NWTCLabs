@@ -1,0 +1,82 @@
+# Stop-LabWork.ps1
+
+$SessionFile = "$psscriptroot\CurrentSession.json"
+
+$sessionfile
+
+if (-not (Test-Path $SessionFile))
+{
+    Write-Host "No active session found."
+    return
+}
+
+$Session = Get-Content $SessionFile | ConvertFrom-Json
+
+$EndTime = Get-Date
+$StartTime = [datetime]$Session.StartTime
+
+$Elapsed = New-TimeSpan `
+    -Start $StartTime `
+    -End $EndTime
+
+$Hours = [math]::Round($Elapsed.TotalHours,2)
+
+$Notes = Read-Host "Notes (optional)"
+
+$CsvFile = "$PSScriptRoot\LabTime.csv"
+
+if (-not (Test-Path $CsvFile))
+{
+    "Date,LabName,ActivityType,StartTime,EndTime,Hours,Notes" |
+        Out-File $CsvFile
+}
+
+"$($StartTime.ToString('yyyy-MM-dd'))," +
+"$($Session.LabName)," +
+"$($Session.ActivityType)," +
+"$($StartTime)," +
+"$($EndTime)," +
+"$Hours," +
+"""$Notes""" |
+Add-Content $CsvFile
+
+$ChangeLog = "$PSScriptRoot\ChangeLog.md"
+
+@"
+
+## $($StartTime.ToString('yyyy-MM-dd'))
+
+### $($Session.LabName)
+
+Activity: $($Session.ActivityType)
+
+Start: $StartTime
+
+End: $EndTime
+
+Time Spent: $Hours hours
+
+Notes:
+- $Notes
+
+"@ | Add-Content $ChangeLog
+
+Remove-Item $SessionFile -Force
+
+Write-Host ""
+Write-Host "Session Logged"
+Write-Host "Lab: $($Session.LabName)"
+Write-Host "Activity: $($Session.ActivityType)"
+Write-Host "Hours: $Hours"
+
+$README = "$PSScriptRoot\..\README.md"
+
+@"
+
+## $($StartTime.ToString('yyyy-MM-dd'))
+
+### $($Session.LabName)
+
+Activity: $($Session.ActivityType)
+
+"@ | Add-Content $README
