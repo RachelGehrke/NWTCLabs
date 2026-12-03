@@ -1,5 +1,8 @@
 # Stop-LabWork.ps1
 
+###############################################
+#            JSON Data                        #
+###############################################
 $SessionFile = "$psscriptroot\CurrentSession.json"
 
 $sessionfile
@@ -11,6 +14,10 @@ if (-not (Test-Path $SessionFile))
 }
 
 $Session = Get-Content $SessionFile | ConvertFrom-Json
+
+###############################################
+#            Update Files                     #
+###############################################
 
 $EndTime = Get-Date
 $StartTime = [datetime]$Session.StartTime
@@ -39,25 +46,20 @@ if (-not (Test-Path $CsvFile))
 "$($EndTime)," +
 "$Hours," +
 """$Notes""" |
-Add-Content $CsvFile
+    Add-Content $CsvFile
 
 $ChangeLog = "$PSScriptRoot\ChangeLog.md"
 
 @"
+### $($StartTime.ToString('yyyy-MM-dd'))
 
-## $($StartTime.ToString('yyyy-MM-dd'))
-
-### $($Session.ClassName)
-### $($Session.LabName)
+#### $($Session.ClassName)
+#### $($Session.LabName)
 
 Activity: $($Session.ActivityType)
-
 Start: $StartTime
-
 End: $EndTime
-
 Time Spent: $Hours hours
-
 Notes:
 - $Notes
 
@@ -75,12 +77,5 @@ Write-Host "Hours: $Hours"
 $README = "$PSScriptRoot\..\README.md"
 
 @"
-
-## $($StartTime.ToString('yyyy-MM-dd'))
-
-### $($Session.ClassName)
-### $($Session.LabName)
-
-Activity: $($Session.ActivityType)
-
+[$ActivityType] $($Session.ClassName) - $($Session.LabName) - $($StartTime.ToString('yyyy-MM-dd'))
 "@ | Add-Content $README
