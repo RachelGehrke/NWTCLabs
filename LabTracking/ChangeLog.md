@@ -37,15 +37,3 @@ Time Spent: 0.08 hours
 Notes:
 - 
 
-### 2026-12-03
-
-#### PowerShell Intermediate
-#### PSInt_LM7_Lecture.pptx
-
-Activity: CREATE
-Start: 12/03/2026 10:59:53
-End: 12/03/2026 12:19:11
-Time Spent: 1.32 hours
-Notes:
-- Finished
-
