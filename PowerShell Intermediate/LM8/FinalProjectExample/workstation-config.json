@@ -1,0 +1,10 @@
+{
+    "Organization": "Contoso IT",
+    "ReportDirectory": "Reports",
+    "NetworkSettings": {
+        "IncludeDisconnected": false
+    },
+    "SoftwareSettings": {
+        "MaximumResults": 10
+    }
+}

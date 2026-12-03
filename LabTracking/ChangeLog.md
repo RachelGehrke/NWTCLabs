@@ -37,3 +37,15 @@ Time Spent: 0.08 hours
 Notes:
 - 
 
+### 2026-12-03
+
+#### PowerShell Intermediate
+#### PInt_LM8_Capstone.docx
+
+Activity: TEST
+Start: 12/03/2026 12:25:11
+End: 12/03/2026 12:46:42
+Time Spent: 0.36 hours
+Notes:
+- Created example project 
+
