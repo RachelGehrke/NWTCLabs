@@ -32,11 +32,13 @@ $labclassname = $labclassnames[$labclass - 1].Name
 
 Write-host "Selected lab class name: $labclassname"
 
+$starttime = get-date -Format "yyyy-MM-dd HH:mm:ss"
+
 $Session = @{
     ClassName    = $labclassname
     LabName      = $LabName
     ActivityType = $ActivityType.ToUpper()
-    StartTime    = Get-Date
+    StartTime    = $starttime
 }
 
 $Session |
