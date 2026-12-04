@@ -27,7 +27,7 @@ if (($ActivityType -as [int]) -lt 1 -or ($ActivityType -as [int]) -gt $activityT
 $ActivityType = $activityTypes[$ActivityType - 1]
 
 ### Get the lab class name from the user
-$labclassnames = Get-childitem "$PSScriptRoot\.." -Directory -Exclude "LabTracking"| sort-object Name
+$labclassnames = Get-childitem "$PSScriptRoot\.." -Directory -Exclude "_*"| sort-object Name
 
 Write-Host "Available Class Names:"
 
