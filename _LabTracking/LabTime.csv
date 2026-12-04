@@ -5,3 +5,5 @@ Date,Class,FileName,ActivityType,StartTime,EndTime,Hours,Notes
 2026-12-03,PowerShell Intermediate,PSInt_LM7_Lecture.pptx,CREATE,12/03/2026 10:59:53,12/03/2026 12:19:11,1.32,"Finished"
 2026-12-03,PowerShell Intermediate,PInt_LM8_Capstone.docx,TEST,12/03/2026 12:25:11,12/03/2026 12:46:42,0.36,"Created example project "
 2026-12-04,MS Endpoint Administrator,MSEA_LM5_Lab.docx,TROUBLESHOOT,12/04/2026 10:22:32,12/04/2026 10:29:41,0.12,"Issue #2 - Started VMs for troubleshooting"
+2026-12-04,MS Endpoint Administrator,MSEA_LM6_Lab.docx,TROUBLESHOOT,12/04/2026 11:53:17,12/04/2026 12:04:54,0.19,"starting bastion to access vms"
+2026-12-04,MS Endpoint Administrator,MSEA_LM5_Lab.docx,TROUBLESHOOT,12/04/2026 13:59:30,12/04/2026 15:53:58,1.91,"Fixed issue #2"

@@ -61,3 +61,27 @@ Time Spent: 0.12 hours
 Notes:
 - Issue #2 - Started VMs for troubleshooting
 
+### 2026-12-04
+
+#### MS Endpoint Administrator
+#### MSEA_LM6_Lab.docx
+
+Activity: TROUBLESHOOT
+Start: 12/04/2026 11:53:17
+End: 12/04/2026 12:04:54
+Time Spent: 0.19 hours
+Notes:
+- starting bastion to access vms
+
+### 2026-12-04
+
+#### MS Endpoint Administrator
+#### MSEA_LM5_Lab.docx
+
+Activity: TROUBLESHOOT
+Start: 12/04/2026 13:59:30
+End: 12/04/2026 15:53:58
+Time Spent: 1.91 hours
+Notes:
+- Fixed issue #2
+
