@@ -77,5 +77,6 @@ Write-Host "Hours: $Hours"
 $README = "$PSScriptRoot\..\README.md"
 
 @"
+
 [$ActivityType] $($Session.ClassName) - $($Session.LabName) - $($StartTime.ToString('yyyy-MM-dd'))
 "@ | Add-Content $README
