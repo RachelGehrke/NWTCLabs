@@ -35,7 +35,7 @@ Start: 12/03/2026 07:42:57
 End: 12/03/2026 07:48:01
 Time Spent: 0.08 hours
 Notes:
-- 
+- none
 
 ### 2026-12-03
 
@@ -48,4 +48,16 @@ End: 12/03/2026 12:46:42
 Time Spent: 0.36 hours
 Notes:
 - Created example project 
+
+### 2026-12-04
+
+#### MS Endpoint Administrator
+#### MSEA_LM5_Lab.docx
+
+Activity: TROUBLESHOOT
+Start: 12/04/2026 10:22:32
+End: 12/04/2026 10:29:41
+Time Spent: 0.12 hours
+Notes:
+- Issue #2 - Started VMs for troubleshooting
 
