@@ -35,18 +35,57 @@ for ($i = 0; $i -lt $labclassnames.count; $i++){
     Write-Host "[$($i + 1)] $($labclassnames[$i].Name)"
 }
 
+$menuoption = $i+2
+Write-Host "[$($menuoption)] Unspecified Class Name"
+
 $LabClass = Read-host "`nSelect a Lab Class Name"
 
-if (($labclass -as [int]) -lt 1 -or ($labclass -as [int]) -gt $labclassnames.count) {
+if (($labclass -as [int]) -lt 1 -or ($labclass -as [int]) -gt $menuoption) {
     Write-Error "Invalid Selection."
     return
 }
 
-$labclassname = $labclassnames[$labclass - 1].Name
+if (($labclass -as [int]) -eq $menuoption) {
+    $labclassname = "Unspecified"
+}
+else {
+    $labclassname = $labclassnames[$labclass - 1].Name
+}
+
+#$labclassname = $labclassnames[$labclass - 1].Name
 
 ### Get the Learning Module name from the user
 
-$learningmodules = Get-childitem "$PSScriptRoot\..\$labclassname" -Directory | sort-object Name
+if ($labclassname -eq "Unspecified") {
+    $learningmodulename = "Unspecified"
+}
+else {
+    $learningmodules = Get-childitem "$PSScriptRoot\..\$labclassname" -Directory | sort-object Name
+
+    Write-Host "Available Learning Modules:"
+
+    for ($i = 0; $i -lt $learningmodules.count; $i++){
+        Write-Host "[$($i + 1)] $($learningmodules[$i].Name)"
+    }
+
+    $menuoption = $i+2
+    Write-Host "[$($menuoption)] Unspecified Learning Module"
+
+    $LearningModule = Read-host "`nSelect a Learning Module"
+
+    if (($learningmodule -as [int]) -lt 1 -or ($learningmodule -as [int]) -gt $menuoption) {
+        Write-Error "Invalid Selection."
+        return
+    }
+
+    if (($learningmodule -as [int]) -eq $menuoption) {
+        $learningmodulename = "Unspecified"
+    }
+    else {
+        $learningmodulename = $learningmodules[$learningmodule - 1].Name
+    }
+}
+<#$learningmodules = Get-childitem "$PSScriptRoot\..\$labclassname" -Directory | sort-object Name
 
 Write-Host "Available Learning Modules:"
 
@@ -62,11 +101,40 @@ if (($learningmodule -as [int]) -lt 1 -or ($learningmodule -as [int]) -gt $learn
 }
 
 $learningmodulename = $learningmodules[$learningmodule - 1].Name
-
+#>
 ### Get the lab name from the user
 #$LabName = Read-Host "File Name"
 
-$LabNames = Get-childitem "$PSScriptRoot\..\$labclassname\$learningmodulename" -File | sort-object Name
+if ($learningmodulename -eq "Unspecified") {
+    $LabName = "Unspecified"
+}
+else {
+    $LabNames = Get-childitem "$PSScriptRoot\..\$labclassname\$learningmodulename" -File | sort-object Name
+
+    Write-Host "Available Lab Files:"
+
+    for ($i = 0; $i -lt $LabNames.count; $i++){
+        Write-Host "[$($i + 1)] $($LabNames[$i].Name)"
+    }
+
+    $menuoption = $i+2
+    Write-Host "[$($menuoption)] Unspecified Lab File"
+
+    $Lab = Read-host "`nSelect a Lab File"
+
+    if (($Lab -as [int]) -lt 1 -or ($Lab -as [int]) -gt $menuoption) {
+        Write-Error "Invalid Selection."
+        return
+    }
+
+    if ($Lab -eq $menuoption) {
+        $LabName = "Unspecified"
+    } else {
+        $LabName = $LabNames[$Lab - 1].Name
+    }
+}
+
+<#$LabNames = Get-childitem "$PSScriptRoot\..\$labclassname\$learningmodulename" -File | sort-object Name
 
 Write-Host "Available Lab Files:"
 
@@ -74,14 +142,26 @@ for ($i = 0; $i -lt $LabNames.count; $i++){
     Write-Host "[$($i + 1)] $($LabNames[$i].Name)"
 }
 
+$menuoption = $i++
+Write-Host "[$($menuoption)] Unspecified Lab File"
+
 $Lab = Read-host "`nSelect a Lab File"
 
-if (($Lab -as [int]) -lt 1 -or ($Lab -as [int]) -gt $LabNames.count) {
+if (($Lab -as [int]) -lt 1 -or ($Lab -as [int]) -gt $menuoption) {
     Write-Error "Invalid Selection."
     return
 }
 
-$LabName = $LabNames[$Lab - 1].Name
+if ($Lab -eq $menuoption) {
+    $LabName = "Unspecified"
+} else {
+    $LabName = $LabNames[$Lab - 1].Name
+}
+
+
+
+#$LabName = $LabNames[$Lab - 1].Name
+#>
 
 ###############################################
 #            JSON Data                        #

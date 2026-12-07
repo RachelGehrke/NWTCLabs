@@ -18,3 +18,9 @@
 [TROUBLESHOOT] MS Endpoint Administrator - MSEA_LM6_Lab.docx - 2026-12-04
 
 [TROUBLESHOOT] MS Endpoint Administrator - MSEA_LM5_Lab.docx - 2026-12-04
+
+[TROUBLESHOOT] Unspecified - Unspecified - 2026-12-07
+
+[TROUBLESHOOT] Python Scripting for Cybersecurity - Unspecified - 2026-12-07
+
+[TROUBLESHOOT] Python Scripting for Cybersecurity - PY-Lab0-Setup.docx - 2026-12-07
