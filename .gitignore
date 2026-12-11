@@ -1,5 +1,5 @@
 # Ignore instructor presentation
-*.pptx
+*_i*.pptx
 
 # Ignore word documents
 *.docx
