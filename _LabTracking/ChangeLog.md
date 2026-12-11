@@ -28,3 +28,5 @@
 [UPDATE] Unspecified - Unspecified - 2026-12-11
 
 [REWRITE] Unspecified - Unspecified - 2026-12-11
+
+[REWRITE] PowerShell Intro - Unspecified - 2026-12-11

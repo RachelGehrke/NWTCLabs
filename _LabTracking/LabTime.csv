@@ -12,3 +12,4 @@ Date,Class,FileName,ActivityType,StartTime,EndTime,Hours,Notes
 2026-12-07,Python Scripting for Cybersecurity,PY-Lab0-Setup.docx,TROUBLESHOOT,12/07/2026 11:17:26,12/07/2026 12:27:35,1.17,"Fixed issue #4"
 2026-12-11,Unspecified,Unspecified,UPDATE,12/11/2026 10:57:12,12/11/2026 11:40:33,0.72,"Updated Repo with readme files for each class "
 2026-12-11,Unspecified,Unspecified,REWRITE,12/11/2026 11:41:22,12/11/2026 13:49:58,2.14,"Reworked Course Resources and Instructor Resources modules to align with new labs "
+2026-12-11,PowerShell Intro,Unspecified,REWRITE,12/11/2026 13:53:11,12/11/2026 16:20:42,2.46,"Completed LM1 and LM2 revisions "
