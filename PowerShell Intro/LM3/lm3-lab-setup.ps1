@@ -21,7 +21,7 @@ $BastionPIPName = "BastionPIP-$StudentName"
 
 # Lab Credentials
 $Username = "student"
-$Password = "P@ssword123456"
+$Password = read-host "Enter a password for the VM (minimum 12 characters, including uppercase, lowercase, number, and special character)" -AsSecureString
 $SecurePassword = ConvertTo-SecureString $Password -AsPlainText -Force
 $Credential = New-Object System.Management.Automation.PSCredential(
     $Username,
