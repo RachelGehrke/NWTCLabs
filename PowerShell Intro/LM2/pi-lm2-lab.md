@@ -261,3 +261,11 @@ Return to Canvas to complete the associated worksheet, Notion reflection, and su
 ## Key Takeaway
 
 Variables allow administrators to store information and reuse it without repeatedly retrieving the same data. Understanding when stored information needs to be refreshed is an important foundation for scripting and automation.
+
+---
+
+## Changelog
+
+| Version | Date | Author | Changes |
+|---|---|---|---|
+| 1.0 | 2026-12-11 | Rachel Gehrke | Initial Markdown release. Standardized variable activities, Azure information collection, independent investigation, documentation, and validation checkpoints. |

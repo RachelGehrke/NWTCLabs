@@ -191,3 +191,11 @@ Return to Canvas for reflection and submission requirements.
 ## Key Takeaway
 
 You do not need to memorize every PowerShell command. You need to know how to discover commands, investigate their purpose, and use them responsibly.
+
+---
+
+## Changelog
+
+| Version | Date | Author | Changes |
+|---|---|---|---|
+| 1.0 | 2026-12-11 | Rachel Gehrke | Initial Markdown release. Standardized technical instructions, command discovery, Help investigation, documentation, and validation checkpoints. |
