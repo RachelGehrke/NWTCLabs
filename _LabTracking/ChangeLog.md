@@ -32,3 +32,5 @@
 [REWRITE] PowerShell Intro - Unspecified - 2026-12-11
 
 [REWRITE] PowerShell Intro - Unspecified - 2026-12-11
+
+[TROUBLESHOOT] MS Endpoint Administrator - MSEA_LM8_Capstone.docx - 2026-12-13
