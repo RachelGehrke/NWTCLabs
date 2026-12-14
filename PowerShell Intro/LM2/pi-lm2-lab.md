@@ -25,6 +25,18 @@ You have completed your first week as a junior cloud administrator. Your supervi
 - Refer to the restricted Canvas Lab Environment Configuration & Credentials page if you need access instructions.
 - Create `LM2/lm2-lab.md` in your student GitHub repository. Use a separate heading for each task.
 
+### AI Documentation and Attribution
+
+Follow the AI Zone associated with the corresponding Canvas assignment.
+
+Document required AI prompts, technical recommendations, independent verification, implementation decisions, and testing evidence.
+
+Include appropriate AI citations according to the NWTC AI Usage Guide.
+
+Refer to the AI Documentation and Citation resource in Canvas for additional guidance.
+
+Do not include sensitive information in AI prompts, technical documentation, or shared AI conversation links.
+
 > [!IMPORTANT]
 > Use only read-only commands for this lab. Do not publish credentials, tokens, subscription or tenant IDs, account identifiers, or sensitive resource names. Redact or summarize output, including subscription names when necessary. Use fictional personal information where appropriate.
 
@@ -269,3 +281,4 @@ Variables allow administrators to store information and reuse it without repeate
 | Version | Date | Author | Changes |
 |---|---|---|---|
 | 1.0 | 2026-12-11 | Rachel Gehrke | Initial Markdown release. Standardized variable activities, Azure information collection, independent investigation, documentation, and validation checkpoints. |
+| 1.1 | 2026-12-14 | Rachel Gehrke | Aligned AI documentation and citation expectations with the NWTC AI Usage Guide. |

@@ -24,6 +24,18 @@ You are a junior IT administrator preparing for future automation projects. Your
 - Verify Git and Azure PowerShell access. Consult the restricted Canvas Lab Environment Configuration & Credentials page if needed.
 - Create `LM3/lm3-lab.md` in your student repository, with a heading for each task. Your new script will be `LM3/lm3-lab.ps1`; retain `lm3-lecture.ps1` unchanged.
 
+### AI Documentation and Attribution
+
+Follow the AI Zone associated with the corresponding Canvas assignment.
+
+Document required AI prompts, technical recommendations, independent verification, implementation decisions, and testing evidence.
+
+Include appropriate AI citations according to the NWTC AI Usage Guide.
+
+Refer to the AI Documentation and Citation resource in Canvas for additional guidance.
+
+Do not include sensitive information in AI prompts, technical documentation, or shared AI conversation links.
+
 > [!IMPORTANT]
 > Use read-only information collection commands. Never publish passwords, tokens, account details, tenant or subscription IDs, sensitive paths or resource names. Review scripts and staged changes before pushing. Follow the AI designation in Canvas; AI investigation is not permission to outsource your script or reflection.
 
@@ -259,3 +271,4 @@ Professional scripting is an iterative process: build, run, verify, and commit. 
 | Version | Date | Author | Changes |
 |---|---|---|---|
 | 1.0 | 2026-12-11 | Rachel Gehrke | Initial Markdown release. Moved environment setup to guided practice, added independent script development and revision history, retained repository synchronization and README maintenance, expanded AI verification, and standardized technical documentation and checkpoints. |
+| 1.1 | 2026-12-14 | Rachel Gehrke | Aligned AI documentation and citation expectations with the NWTC AI Usage Guide. |

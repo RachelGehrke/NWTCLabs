@@ -31,6 +31,18 @@ Your manager has asked you to begin documenting the information returned by comm
 - Create `LM4/lm4-lab.md` in your student repository. Use a heading for each task and include commands, representative results, explanations, and sources where applicable.
 - Preserve your guided practice files; create a separate lab script in Task 5.
 
+### AI Documentation and Attribution
+
+Follow the AI Zone associated with the corresponding Canvas assignment.
+
+Document required AI prompts, technical recommendations, independent verification, implementation decisions, and testing evidence.
+
+Include appropriate AI citations according to the NWTC AI Usage Guide.
+
+Refer to the AI Documentation and Citation resource in Canvas for additional guidance.
+
+Do not include sensitive information in AI prompts, technical documentation, or shared AI conversation links.
+
 > [!WARNING]
 > Use read-only investigation commands. Do not invoke unfamiliar methods, stop processes, or modify Azure resources. Never publish credentials, tokens, account details, subscription or tenant IDs, confidential resource names, or sensitive paths. Sanitize evidence before sharing or committing it. Follow the AI usage designation in Canvas.
 
@@ -270,3 +282,4 @@ PowerShell objects contain structured information beyond their default displayed
 | Version | Date | Author | Changes |
 |---|---|---|---|
 | 1.0 | 2026-12-13 | Rachel Gehrke | Initial Markdown release. Retained five original tasks and worksheet checkpoints; standardized the Windows development workflow, added property retrieval, object type comparisons, independent script development and testing, and safe documentation practices. |
+| 1.1 | 2026-12-14 | Rachel Gehrke | Aligned AI documentation and citation expectations with the NWTC AI Usage Guide. |

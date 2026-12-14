@@ -29,6 +29,18 @@ Your cloud team needs a reusable reporting tool that retrieves virtual machine i
 - Verify `$PSVersionTable`, `Get-Location`, and `git status`. Preserve outstanding work before synchronizing; run `git pull` if the working tree is clean. Stop and seek assistance if conflicts occur.
 - Create `LM5/lm5-lab.md` with a heading for each of the seven tasks. Preserve `pipeline-demo.ps1` from guided practice.
 
+### AI Documentation and Attribution
+
+Follow the AI Zone associated with the corresponding Canvas assignment.
+
+Document required AI prompts, technical recommendations, independent verification, implementation decisions, and testing evidence.
+
+Include appropriate AI citations according to the NWTC AI Usage Guide.
+
+Refer to the AI Documentation and Citation resource in Canvas for additional guidance.
+
+Do not include sensitive information in AI prompts, technical documentation, or shared AI conversation links.
+
 > [!WARNING]
 > Use read-only Azure commands. Do not create, modify, restart, or delete resources for this report. Never commit credentials, tokens, account details, tenant or subscription identifiers, confidential resource names, or sensitive output. Sanitize evidence before committing or sharing it, including with AI tools. Follow the AI usage designation in Canvas.
 
@@ -325,3 +337,4 @@ A useful inventory report is built around an administrative need. PowerShell pip
 | Version | Date | Author | Changes |
 |---|---|---|---|
 | 1.0 | 2026-12-13 | Rachel Gehrke | Initial Markdown release. Retained seven original tasks and worksheet checkpoints; added context verification, original versus selected object comparisons, five tested script revisions, constrained AI verification, and safe documentation practices. |
+| 1.1 | 2026-12-14 | Rachel Gehrke | Aligned AI documentation and citation expectations with the NWTC AI Usage Guide. |

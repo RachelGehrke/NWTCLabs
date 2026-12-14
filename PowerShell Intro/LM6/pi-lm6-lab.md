@@ -30,6 +30,18 @@ Your manager needs a report showing which accessible virtual machines are runnin
 - Create `LM6/lm6-lab.md` for technical evidence. Create a separate `LM6/vm-status-report.ps1` during Task 3.
 - Review the lab worksheet and assignment-specific AI expectations in Canvas.
 
+### AI Documentation and Attribution
+
+Follow the AI Zone associated with the corresponding Canvas assignment.
+
+Document required AI prompts, technical recommendations, independent verification, implementation decisions, and testing evidence.
+
+Include appropriate AI citations according to the NWTC AI Usage Guide.
+
+Refer to the AI Documentation and Citation resource in Canvas for additional guidance.
+
+Do not include sensitive information in AI prompts, technical documentation, or shared AI conversation links.
+
 > [!IMPORTANT]
 > Use read-only commands throughout this lab. Do not start, stop, restart, resize, or create Azure resources to manufacture report results. Use the approved procedure for managing your own development VM only. Keep credentials, tenant/subscription identifiers, and confidential resource information out of GitHub and AI prompts. Use consistent fictional labels in representative output when needed.
 
@@ -302,3 +314,4 @@ A useful operational report does more than retrieve information. It applies mean
 | Version | Date | Author | Changes |
 |---|---|---|---|
 | 1.0 | 2026-12-13 | Rachel Gehrke | Initial Markdown release. Retained six lab tasks; corrected status object investigation, added complementary filters, count verification, empty-result troubleshooting, incremental Git revisions, and AI verification. |
+| 1.1 | 2026-12-14 | Rachel Gehrke | Aligned AI documentation and citation expectations with the NWTC AI Usage Guide. |

@@ -25,6 +25,18 @@ You have joined an IT department that uses Microsoft Azure. As part of your onbo
 
 > Protect sensitive information. Do not publish credentials, tokens, subscription or tenant IDs, personal account details, or sensitive file paths. Summarize or redact output as needed.
 
+### AI Documentation and Attribution
+
+Follow the AI Zone associated with the corresponding Canvas assignment.
+
+Document required AI prompts, technical recommendations, independent verification, implementation decisions, and testing evidence.
+
+Include appropriate AI citations according to the NWTC AI Usage Guide.
+
+Refer to the AI Documentation and Citation resource in Canvas for additional guidance.
+
+Do not include sensitive information in AI prompts, technical documentation, or shared AI conversation links.
+
 ## Task 1: Verify Your Environment
 
 ### Objective
@@ -199,3 +211,4 @@ You do not need to memorize every PowerShell command. You need to know how to di
 | Version | Date | Author | Changes |
 |---|---|---|---|
 | 1.0 | 2026-12-11 | Rachel Gehrke | Initial Markdown release. Standardized technical instructions, command discovery, Help investigation, documentation, and validation checkpoints. |
+| 1.1 | 2026-12-14 | Rachel Gehrke | Aligned AI documentation and citation expectations with the NWTC AI Usage Guide. |

@@ -104,6 +104,21 @@ Document commands investigated, property names, observations, implementation dec
 
 **Validation checkpoint:** Expanded metadata is displayed accurately or explicitly identified as unavailable after documented investigation. Existing inventory and filtering still work.
 
+### PowerShell Help Investigation Evidence
+
+Document at least one meaningful investigation using Get-Help.
+
+Include:
+
+- The command or parameter you investigated.
+- The PowerShell Help command you executed.
+- The relevant information you discovered.
+- How that information influenced a technical decision within your solution.
+
+If local Help information is incomplete, consult the corresponding official Microsoft documentation and identify that source.
+
+Your documentation should demonstrate how you used PowerShell Help to support independent technical learning and decision-making.
+
 ## Phase 3: Improve Report Presentation
 
 **Goal:** Communicate monitoring information clearly to another administrator.
@@ -373,3 +388,4 @@ Professional automation requires more than writing a working script. It requires
 | Version | Date | Author | Changes |
 |---|---|---|---|
 | 1.0 | 2026-12-13 | Rachel Gehrke | Initial Markdown release; retained original nine functional requirements and five project files, integrated LM7 baseline, clarified monitoring scope, and added phased development, summary reconciliation, final testing, and professional delivery requirements. |
+| 1.1 | 2026-12-14 | Rachel Gehrke | Added PowerShell Help phase to Phase 2 |
