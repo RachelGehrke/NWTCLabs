@@ -1,5 +1,6 @@
 ﻿# Path to the input text file
-$file = "C:\Users\15004979\Downloads\FinishedAzureTenants.txt"
+$file = read-host "Enter the path to the input text file (e.g., C:\path\to\your\file.txt):"
+$resultfile = read-host "Enter the path to the output CSV file (e.g., C:\path\to\your\output.csv):"
 
 # Read the file content
 $content = Get-Content $file
@@ -36,4 +37,4 @@ foreach ($line in $content) {
 }
 
 # Export to CSV
-$results | Export-Csv -Path "C:\Users\15004979\Documents\FinishedAzureTenants.csv" -NoTypeInformation
+$results | Export-Csv -Path $resultfile -NoTypeInformation
