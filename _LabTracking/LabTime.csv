@@ -17,3 +17,4 @@ Date,Class,FileName,ActivityType,StartTime,EndTime,Hours,Notes
 2026-12-13,MS Endpoint Administrator,MSEA_LM8_Capstone.docx,TROUBLESHOOT,12/13/2026 08:39:29,12/13/2026 08:49:54,0.17,"Updated capstone project to exclude any implementation and make it clearer that this is a design only lab"
 2026-12-13,PowerShell Intro,Unspecified,REWRITE,12/13/2026 08:51:21,12/13/2026 14:36:33,5.75,"Finished reworking LMs. TODO: Verify CC"
 2026-12-14,PowerShell Intro,Unspecified,REWRITE,12/14/2026 12:39:28,12/14/2026 17:17:06,4.63,"Completed rewrite of PowerShell Intro"
+2026-12-14,PowerShell Intro,Unspecified,REWRITE,12/14/2026 17:32:40,12/14/2026 18:45:10,1.21,"I wasn't done... added in the rubrics for all assignments"
