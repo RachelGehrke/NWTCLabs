@@ -311,6 +311,8 @@ A useful operational report does more than retrieve information. It applies mean
 
 ## Changelog
 
+**Table: Document revision history**
+
 | Version | Date | Author | Changes |
 |---|---|---|---|
 | 1.0 | 2026-12-13 | Rachel Gehrke | Initial Markdown release. Retained six lab tasks; corrected status object investigation, added complementary filters, count verification, empty-result troubleshooting, incremental Git revisions, and AI verification. |

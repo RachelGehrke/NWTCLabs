@@ -23,8 +23,6 @@ You have joined an IT department that uses Microsoft Azure. As part of your onbo
 - Verify access to your assigned Azure environment and student GitHub repository.
 - Refer to the restricted Canvas Lab Environment Configuration & Credentials page for access instructions.
 
-> Protect sensitive information. Do not publish credentials, tokens, subscription or tenant IDs, personal account details, or sensitive file paths. Summarize or redact output as needed.
-
 ### AI Documentation and Attribution
 
 Follow the AI Zone associated with the corresponding Canvas assignment.
@@ -36,6 +34,8 @@ Include appropriate AI citations according to the NWTC AI Usage Guide.
 Refer to the AI Documentation and Citation resource in Canvas for additional guidance.
 
 Do not include sensitive information in AI prompts, technical documentation, or shared AI conversation links.
+
+> Protect sensitive information. Do not publish credentials, tokens, subscription or tenant IDs, personal account details, or sensitive file paths. Summarize or redact output as needed.
 
 ## Task 1: Verify Your Environment
 
@@ -175,6 +175,8 @@ Verify that you have examined all three commands and can distinguish information
 
 ## Troubleshooting
 
+**Table: Troubleshooting**
+
 | Issue | Suggested action |
 |---|---|
 | Cloud Shell opens in Bash | Switch to PowerShell using the shell selector. |
@@ -207,6 +209,8 @@ You do not need to memorize every PowerShell command. You need to know how to di
 ---
 
 ## Changelog
+
+**Table: Document revision history**
 
 | Version | Date | Author | Changes |
 |---|---|---|---|

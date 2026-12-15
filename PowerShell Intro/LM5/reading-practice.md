@@ -167,6 +167,8 @@ Review the staged changes before committing. If unrelated changes are staged, re
 
 ## Troubleshooting
 
+**Table: Troubleshooting**
+
 | Issue | Recommended action |
 |---|---|
 | Get-Service is unavailable | Verify that you are using the assigned Windows VM and PowerShell 7. |
@@ -200,6 +202,8 @@ A useful pipeline begins with an administrative question. Discover the available
 ---
 
 ## Changelog
+
+**Table: Document revision history**
 
 | Version | Date | Author | Changes |
 |---|---|---|---|

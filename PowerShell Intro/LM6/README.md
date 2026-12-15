@@ -34,6 +34,8 @@ You will apply these skills to local Windows objects, Azure virtual machine inve
 
 Complete guided practice before beginning the operational lab. Review lecture materials and assigned reading in Canvas.
 
+**Table: Module Activities**
+
 | Activity | Description |
 | --- | --- |
 | [Guided Practice](guided-practice.md) | Evaluate comparisons, filter local and Azure objects, investigate compound conditions and pipeline order, verify stored results, and develop a regional VM inventory report. |
@@ -57,6 +59,8 @@ Complete guided practice before beginning the operational lab. Review lecture ma
 > Reading practice uses local objects and does not require Azure authentication or an additional PowerShell script.
 
 ## Key PowerShell Commands
+
+**Table: PowerShell Commands**
 
 | Command or Syntax | Purpose |
 | --- | --- |
@@ -87,6 +91,8 @@ Complete guided practice before beginning the operational lab. Review lecture ma
 
 The following examples compare individual numeric values and return Boolean results.
 
+**Table: Comparison Operators**
+
 | Operator | Meaning | Example | Result |
 | --- | --- | --- | --- |
 | `-eq` | Equal to | `10 -eq 10` | True |
@@ -97,6 +103,8 @@ The following examples compare individual numeric values and return Boolean resu
 | `-le` | Less than or equal to | `10 -le 10` | True |
 
 ### Logical Operators
+
+**Table: Logical Operators**
 
 | Operator | Meaning | Example | Result |
 | --- | --- | --- | --- |
@@ -156,6 +164,8 @@ If a filter returns no objects, investigate whether retrieval succeeded, whether
 > VM power state does not establish application health. A non-running VM may be intentionally stopped or deallocated. Missing status information also requires investigation. Use observed values rather than assuming that example regions or status groups exist in your environment.
 
 ## Key Git Commands
+
+**Table: Git Commands**
 
 | Command | Purpose |
 | --- | --- |

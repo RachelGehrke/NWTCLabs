@@ -356,6 +356,8 @@ When finished using your Azure VM, follow the approved shutdown and deallocation
 
 ## Troubleshooting
 
+**Table: Troubleshooting**
+
 | Issue | Suggested action |
 |---|---|
 | Pipeline produces no results | Test the first command independently and verify that it returns objects. |
@@ -397,6 +399,8 @@ A useful administrative report begins with a question. Retrieve the relevant obj
 ---
 
 ## Changelog
+
+**Table: Document revision history**
 
 | Version | Date | Author | Changes |
 |---|---|---|---|

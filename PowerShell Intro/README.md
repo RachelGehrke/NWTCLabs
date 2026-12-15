@@ -26,6 +26,8 @@ This course develops foundational knowledge of the PowerShell language, editors,
 
 You do not need to memorize every command or become an expert programmer overnight. Start small, experiment, and learn to use the tools available to you.
 
+**Table: Course Info**
+
 | Course information | Details |
 |---|---|
 | Course number | 10-150-191 |
@@ -44,6 +46,8 @@ You do not need to memorize every command or become an expert programmer overnig
 
 ## 🧰 Areas of Focus
 
+**Table: Areas of Focus**
+
 | Topic | Practical application |
 |---|---|
 | PowerShell help | Find documentation, syntax, parameters, and examples. |
@@ -58,6 +62,8 @@ You do not need to memorize every command or become an expert programmer overnig
 ## 📚 Learning Module Guide
 
 The following guide summarizes the learning activities in the course syllabus. Refer to Canvas for current instructions, specific topics, and submission requirements.
+
+**Table: Module Guide**
 
 | Module | Learning activities |
 |---|---|
@@ -174,6 +180,8 @@ Use meaningful filenames and commit messages. Keep unrelated files and sensitive
 
 ## 🧪 Test Your Code
 
+**Table: Testing Code**
+
 | Practice scenario | What to check |
 |---|---|
 | Change a variable | Does the output reflect the new value? |
@@ -193,6 +201,8 @@ As you prepare, break the problem into smaller tasks, test your commands, explai
 ## 🔗 Technical Reference Library
 
 These supplemental resources can help you explore concepts and troubleshoot independently.
+
+**Table: Reference Library**
 
 | Resource | Purpose |
 |---|---|
@@ -219,6 +229,8 @@ If you find an outdated instruction, broken link, or error in repository materia
 For assignment help, contact your current instructor through the communication channels specified in Canvas or the syllabus.
 
 ## 👩‍💻 Course Navigation
+
+**Table: Course Navigation**
 
 | Course | Focus |
 |---|---|

@@ -55,6 +55,8 @@ The first three files already exist from LM7. Extend them; create the final two 
 
 ## Final Script Requirements
 
+**Table: Requirements**
+
 | ID | Requirement | Acceptance evidence |
 |---|---|---|
 | R1 | Report heading and date | Exact heading `Azure VM Health Monitoring Report` and current date at execution. |
@@ -183,6 +185,8 @@ Document your AI investigation, independent verification, implementation, and te
 
 Repeat the LM7 five-state tests using actual values appropriate to your classification logic. Extend the tests to verify the summary. Keep controlled test code separate from production retrieval and include it in your notes so another administrator can reproduce your tests.
 
+**Table: Testing Table**
+
 | Test case | Expected behavior |
 |---|---|
 | Running state | Running classification; running count increases once. |
@@ -221,6 +225,8 @@ Compare final behavior against the LM7 baseline. Repeat relevant tests after cha
 ### Testing documentation
 
 Add a final testing section to `capstone-notes.md`:
+
+**Table: Testing Table**
 
 | Test ID | Requirement | Test type | Input or setup | Expected result | Actual result | Pass/Fail/Blocked | Notes or correction |
 |---|---|---|---|---|---|---|---|
@@ -342,6 +348,8 @@ Maintain your LM8 Notes and Commands pages as useful personal technical referenc
 
 ## Troubleshooting Reference
 
+**Table: Troubleshooting**
+
 | Issue | Suggested investigation |
 |---|---|
 | Azure retrieval fails | Verify command availability, authentication, authorized context, and permissions. |
@@ -384,6 +392,8 @@ Professional automation requires more than writing a working script. It requires
 ---
 
 ## Changelog
+
+**Table: Document revision history**
 
 | Version | Date | Author | Changes |
 |---|---|---|---|

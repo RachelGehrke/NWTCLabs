@@ -341,6 +341,8 @@ Save all work and verify it is pushed before leaving the VM. If you are finished
 
 ## Troubleshooting
 
+**Table: Troubleshooting**
+
 | Issue | Suggested action |
 |---|---|
 | VM deployment fails | Record the error; contact the instructor before redeploying. |
@@ -377,6 +379,8 @@ A professional PowerShell workflow is more than writing commands: build, run, ve
 ---
 
 ## Changelog
+
+**Table: Document revision history**
 
 | Version | Date | Author | Changes |
 |---|---|---|---|

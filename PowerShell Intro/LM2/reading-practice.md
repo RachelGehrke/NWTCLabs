@@ -133,6 +133,8 @@ Use fenced PowerShell code blocks for commands and distinguish commands from out
 
 ## Troubleshooting
 
+**Table: Troubleshooting**
+
 | Issue | Suggested action |
 |---|---|
 | No matching commands | Try a broader search term. |

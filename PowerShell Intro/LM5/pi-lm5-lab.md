@@ -298,6 +298,8 @@ Complete worksheet Question 7 in Canvas.
 
 ## Troubleshooting
 
+**Table: Troubleshooting**
+
 | Issue | Recommended investigation |
 |---|---|
 | Azure command not recognized | Verify PowerShell environment and approved Az module setup. |
@@ -333,6 +335,8 @@ A useful inventory report is built around an administrative need. PowerShell pip
 ---
 
 ## Changelog
+
+**Table: Document revision history**
 
 | Version | Date | Author | Changes |
 |---|---|---|---|

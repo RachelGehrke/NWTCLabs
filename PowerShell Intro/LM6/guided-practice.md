@@ -65,6 +65,8 @@ Record the workspace verification, LM5 script review, and your explanation of se
 
 Predict the result of each expression before executing it.
 
+**Table: Evaluate Comparison Expressions**
+
 | Expression | Prediction | Actual result |
 |---|---|---|
 | `25 -gt 10` | | |
@@ -441,6 +443,8 @@ A useful filter begins with a clearly defined requirement. Investigate available
 ---
 
 ## Changelog
+
+**Table: Document revision history**
 
 | Version | Date | Author | Changes |
 |---|---|---|---|

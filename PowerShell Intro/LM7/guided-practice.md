@@ -280,6 +280,8 @@ $serviceState = $null
 
 Assign only one value at a time, then execute the decision structure. Predict each outcome. For missing state, the fallback should clearly indicate that the state is unavailable or requires investigation. If your current message is unclear, improve it and retest.
 
+**Table: Test Table**
+
 | Test input | Expected result | Actual result | Pass/Fail | Evidence or correction |
 |---|---|---|---|---|
 | Running | | | | |
@@ -375,6 +377,8 @@ If a file has no changes, no additional commit is necessary. Verify the files an
 
 ## Troubleshooting
 
+**Table: Troubleshooting**
+
 | Symptom | Investigation |
 |---|---|
 | No conditional message | Evaluate the condition separately and inspect the actual input |
@@ -412,6 +416,8 @@ Automation combines reliable information retrieval with decisions and repetition
 ---
 
 ## Changelog
+
+**Table: Document revision history**
 
 | Version | Date | Author | Changes |
 |---|---|---|---|

@@ -243,6 +243,8 @@ If unrelated files are staged, stop and review before committing. If a push fail
 
 ## Troubleshooting
 
+**Table: Troubleshooting**
+
 | Issue | Suggested investigation |
 |---|---|
 | Get-Member receives no input | Verify the command returned an object and the variable was assigned in the current session. |
@@ -278,6 +280,8 @@ PowerShell objects contain structured information beyond their default displayed
 ---
 
 ## Changelog
+
+**Table: Document revision history**
 
 | Version | Date | Author | Changes |
 |---|---|---|---|

@@ -244,6 +244,8 @@ Confirm that all three variables contain the intended information and that you c
 
 ## Troubleshooting
 
+**Table: Troubleshooting**
+
 | Issue | Suggested action |
 | --- | --- |
 | Assignment displays no output | This is normal for a simple assignment. Enter the variable name to display its value. |
@@ -277,6 +279,8 @@ Variables allow administrators to store information and reuse it without repeate
 ---
 
 ## Changelog
+
+**Table: Document revision history**
 
 | Version | Date | Author | Changes |
 |---|---|---|---|

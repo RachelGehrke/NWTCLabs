@@ -21,6 +21,8 @@ The focus of this module is learning how to find and use information rather than
 
 Complete the following activities in order. Review the associated lecture materials and assigned reading in Canvas.
 
+**Table: Module Activities**
+
 | Activity | Description |
 | --- | --- |
 | [Guided Practice](guided-practice.md) | Set up your course tools, run introductory commands, and practice command discovery and documentation. |
@@ -34,6 +36,8 @@ Complete the following activities in order. Review the associated lecture materi
 - Review the lab environment configuration instructions in Canvas.
 
 ## Key PowerShell Commands
+
+**Table: PowerShell Commands**
 
 | Command | Purpose |
 | --- | --- |

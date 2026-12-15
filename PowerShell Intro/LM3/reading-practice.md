@@ -179,6 +179,8 @@ Review staged changes before committing. If unrelated changes are staged, stop a
 
 ## Troubleshooting
 
+**Table: Troubleshooting**
+
 | Issue | Suggested approach |
 |---|---|
 | Provider or drive is unavailable | Check `Get-PSProvider` and `Get-PSDrive`; select an available alternative. |
@@ -209,6 +211,8 @@ PowerShell providers offer a consistent way to navigate different kinds of resou
 ---
 
 ## Changelog
+
+**Table: Document revision history**
 
 | Version | Date | Author | Changes |
 |---|---|---|---|

@@ -317,6 +317,8 @@ Save and push your work. When finished, follow the course-approved VM shutdown a
 
 ## Troubleshooting
 
+**Table: Troubleshooting**
+
 | Issue | Suggested action |
 |---|---|
 | Get-Member receives no input | Verify the command or variable actually returned an object. |
@@ -353,6 +355,8 @@ PowerShell returns structured objects, not merely displayed text. Retrieve objec
 ---
 
 ## Changelog
+
+**Table: Document revision history**
 
 | Version | Date | Author | Changes |
 |---|---|---|---|

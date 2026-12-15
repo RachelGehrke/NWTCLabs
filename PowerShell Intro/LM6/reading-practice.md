@@ -204,6 +204,8 @@ Object properties provide the information needed to evaluate conditions. A usefu
 
 ## Changelog
 
+**Table: Document revision history**
+
 | Version | Date | Author | Changes |
 |---|---|---|---|
 | 1.0 | 2026-12-13 | Rachel Gehrke | Initial Markdown release. Added local file object investigation, numeric boundary comparisons, compound conditions, complementary filters, count verification, independent investigation, and structured AI verification. |

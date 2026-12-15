@@ -104,6 +104,8 @@ Do not include credentials, tokens, subscription or tenant IDs, personal informa
 
 ## Troubleshooting
 
+**Table: Troubleshooting**
+
 | Issue | Suggested action |
 |---|---|
 | Search returns no commands | Try a different noun or broader wildcard. |

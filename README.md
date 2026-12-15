@@ -32,6 +32,8 @@ Select your course below to access its dedicated directory and course resources.
 
 ### Systems Administration
 
+**Table: Systems Administration**
+
 | Course | Areas of focus |
 | --- | --- |
 | [Microsoft Server Intro](./MS%20Server%20Intro/) | Windows Server fundamentals, Active Directory, storage, remote management, and infrastructure services |
@@ -41,6 +43,8 @@ Select your course below to access its dedicated directory and course resources.
 
 ### Scripting & Automation
 
+**Table: Scripting and Automation**
+
 | Course | Areas of focus |
 | --- | --- |
 | [PowerShell Intro](./PowerShell%20Intro/) | Command discovery, variables, conditionals, loops, and programming logic |
@@ -48,6 +52,8 @@ Select your course below to access its dedicated directory and course resources.
 | [PowerShell Advanced](./PowerShell%20Advanced/) | Advanced functions, modules, scripting best practices, and Desired State Configuration |
 
 ### Cybersecurity
+
+**Table: Cybersecurity**
 
 | Course | Areas of focus |
 | --- | --- |
@@ -133,6 +139,8 @@ NWTCLabs/
 
 ### Supporting Resources
 
+**Table: Supporting Resources**
+
 | Directory | Purpose |
 | --- | --- |
 | [_HelperScripts](./_HelperScripts/) | Supporting utilities for lab development and maintenance |
@@ -143,6 +151,8 @@ Directories beginning with an underscore support repository and lab maintenance.
 ## Technical Reference Library
 
 Use official documentation to investigate unfamiliar concepts, commands, and configuration options. These are supplemental references; individual courses may specify additional resources.
+
+**Table: Reference Library**
 
 | Topic | Reference |
 | --- | --- |

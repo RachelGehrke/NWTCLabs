@@ -22,6 +22,8 @@ The focus of this module is understanding how variables support administrative e
 
 Complete the following activities in order. Review the associated lecture materials and assigned reading in Canvas.
 
+**Table: Module Activities**
+
 | Activity | Description |
 | --- | --- |
 | [Guided Practice](guided-practice.md) | Practice creating, modifying, and displaying variables, storing command output, and comparing stored and current information. |
@@ -37,6 +39,8 @@ Complete the following activities in order. Review the associated lecture materi
 - Complete the assigned reading before beginning the reading practice.
 
 ## Key PowerShell Commands
+
+**Table: PowerShell Commands**
 
 | Command or Syntax | Purpose |
 | --- | --- |

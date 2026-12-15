@@ -230,6 +230,8 @@ PowerShell Intro
 
 ## Troubleshooting
 
+**Table: Troubleshooting**
+
 | Issue | What to check |
 | --- | --- |
 | Assignment displays nothing | This is normal. Enter the variable name to display its value. |

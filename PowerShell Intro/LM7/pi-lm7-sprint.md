@@ -116,6 +116,8 @@ Use a temporary local test block with the same decision logic as your report. Su
 
 Record actual test inputs, predicted output, observed output, pass/fail status, and corrections in `capstone-notes.md`.
 
+**Table: Test Table**
+
 | Test input | Expected result | Actual result | Pass/Fail | Notes |
 |---|---|---|---|---|
 | Your test value | Your prediction | Your observation | Your evaluation | Evidence or correction |
@@ -166,6 +168,8 @@ Reserve expanded VM property reporting, colored messages, aggregate classificati
 
 ## Troubleshooting
 
+**Table: Troubleshooting**
+
 | Issue | Investigation |
 |---|---|
 | Azure command unavailable | Verify module and command availability; follow approved setup instructions. |
@@ -207,6 +211,8 @@ Professional automation combines reliable retrieval, meaningful conditions, repe
 ---
 
 ## Changelog
+
+**Table: Document revision history**
 
 | Version | Date | Author | Changes |
 |---|---|---|---|

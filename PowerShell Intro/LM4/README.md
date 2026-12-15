@@ -30,6 +30,8 @@ You will also explore how objects pass between commands through the pipeline, pr
 
 Complete the following activities in order. Review the associated lecture materials and assigned reading in Canvas.
 
+**Table: Module Activities**
+
 | Activity | Description |
 | --- | --- |
 | [Guided Practice](guided-practice.md) | Investigate displayed output, object types, properties, stored values, and Azure objects. Verify AI-generated information and develop a guided object investigation script. |
@@ -49,6 +51,8 @@ Complete the following activities in order. Review the associated lecture materi
 - Review the course AI Usage Guide in Canvas.
 
 ## Key PowerShell Commands
+
+**Table: PowerShell Commands**
 
 | Command or Syntax | Purpose |
 | --- | --- |
@@ -83,6 +87,8 @@ Complete the following activities in order. Review the associated lecture materi
 > A command may return one object or multiple objects. When objects are passed through the pipeline, Get-Member normally reports members for each distinct object type rather than repeating the listing for every object. This module focuses on discovering and retrieving information, not advanced pipeline processing or method invocation.
 
 ## Key Git Commands
+
+**Table: Git Commands**
 
 | Command | Purpose |
 | --- | --- |

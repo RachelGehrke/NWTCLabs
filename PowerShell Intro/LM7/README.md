@@ -32,6 +32,8 @@ You will first develop a local Windows Service Monitoring Solution through guide
 
 Complete guided practice before beginning the Capstone Sprint. Review lecture materials and assessment requirements in Canvas.
 
+**Table: Module Activities**
+
 | Activity | Description |
 | --- | --- |
 | [Guided Practice](guided-practice.md) | Develop a Windows Service Monitoring Solution, investigate conditions and loops, test multiple execution paths, and preserve meaningful script revisions. |
@@ -54,6 +56,8 @@ After completing the sprint, review the Capstone Preparation readiness checkpoin
 
 ## Key PowerShell Commands
 
+**Table: PowerShell Commands**
+
 | Command or Syntax | Purpose |
 | --- | --- |
 | `Get-Command` | Discovers available commands. |
@@ -75,6 +79,8 @@ After completing the sprint, review the Capstone Preparation readiness checkpoin
 If local Help is incomplete, consult official PowerShell documentation.
 
 ### Comparison and Conditional Execution
+
+**Table: Comparison Operators**
 
 | Operator | Purpose |
 | --- | --- |
@@ -131,6 +137,8 @@ foreach ($number in $numbers) {
 
 A script that executes without errors may still produce incorrect results.
 
+**Table: Test Table**
+
 | Testing Approach | Purpose |
 | --- | --- |
 | Controlled testing | Evaluate logic using temporary sample inputs, including states not present in the environment. |
@@ -143,6 +151,8 @@ Document the input, expected result, actual result, pass/fail status, and releva
 > VM power state does not establish operating system health, application availability, or security posture. A stopped or deallocated VM may be intentionally unavailable. Missing or unrecognized information requires investigation. Never modify resources simply to produce a particular test result.
 
 ## Key Git Commands
+
+**Table: Git Commands**
 
 | Command | Purpose |
 | --- | --- |

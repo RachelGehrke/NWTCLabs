@@ -142,6 +142,8 @@ Stop if unrelated changes are staged; resolve them before committing. Verify tha
 
 ## Troubleshooting
 
+**Table: Troubleshooting**
+
 | Issue | Suggested approach |
 |---|---|
 | Get-Member receives no objects | Run the source command separately and confirm that it returns information. |
@@ -173,6 +175,8 @@ PowerShell pipelines pass objects between commands. Understanding what those obj
 ---
 
 ## Changelog
+
+**Table: Document revision history**
 
 | Version | Date | Author | Changes |
 |---|---|---|---|

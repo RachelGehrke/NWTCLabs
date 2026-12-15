@@ -27,6 +27,8 @@ This module is an independent capstone work period. There are no new lecture mat
 
 ## Module Activities
 
+**Table: Module Activities**
+
 | Activity | Description |
 | --- | --- |
 | [Final Capstone: Azure VM Health Monitoring Solution](pi-lm8-capstone.md) | Complete the seven development phases, verify requirements R1–R9, and deliver your completed project. |
@@ -49,6 +51,8 @@ Review the Final Capstone Overview, submission assignments, and Course Completio
 
 ## Capstone Development Roadmap
 
+**Table: Development Roadmap**
+
 | Phase | Focus | Validation goal |
 | --- | --- | --- |
 | 1. Review and Validate the Existing Solution | Baseline, plan, existing tests | Establish a traceable working starting point. |
@@ -62,6 +66,8 @@ Review the Final Capstone Overview, submission assignments, and Course Completio
 Complete meaningful improvements incrementally. Test and document throughout development rather than postponing verification until the end.
 
 ## Key PowerShell Commands
+
+**Table: PowerShell Commands**
 
 | Command or Syntax | Purpose |
 | --- | --- |
@@ -86,6 +92,8 @@ These commands are reference points, not a complete implementation. Investigate 
 
 ### Review Previous Technical Skills
 
+**Table: Technical Skills**
+
 | Module | Development focus | Reference |
 | --- | --- | --- |
 | LM1 | Discover and Retrieve | [PowerShell foundations](../LM1/README.md) |
@@ -100,6 +108,8 @@ These commands are reference points, not a complete implementation. Investigate 
 ## Monitoring Scope and Limitations
 
 The project retains the name Azure VM Health Monitoring Solution, but it monitors power state and administrative metadata rather than overall system health.
+
+**Table: Capstone Scope**
 
 | Classification | Interpretation |
 | --- | --- |
@@ -121,6 +131,8 @@ Matching totals alone do not prove that individual classifications are correct. 
 
 ## Testing and Verification
 
+**Table: Capstone Testing**
+
 | Testing approach | Purpose |
 | --- | --- |
 | Controlled testing | Evaluate the same classification and counting logic with known inputs, including missing states and different collection sizes. |
@@ -131,6 +143,8 @@ Matching totals alone do not prove that individual classifications are correct. 
 Record actual inputs, expected behavior, observed results, pass/fail/blocked status, corrections, and retesting. Clearly distinguish controlled inputs from live data. Consult the capstone instructions for the complete required test coverage.
 
 ## Key Git Commands
+
+**Table: Git Commands**
 
 | Command | Purpose |
 | --- | --- |

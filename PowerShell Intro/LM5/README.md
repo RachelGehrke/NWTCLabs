@@ -33,6 +33,8 @@ You will apply these skills to local process and service information, Azure virt
 
 Complete the following activities in order. Review the associated lecture materials and assigned reading in Canvas.
 
+**Table: Module Activities**
+
 | Activity | Description |
 | --- | --- |
 | [Guided Practice](guided-practice.md) | Investigate pipeline behavior, select properties, compare stored objects, plan an administrative report, and develop a local process inventory script through incremental revisions. |
@@ -56,6 +58,8 @@ Complete the following activities in order. Review the associated lecture materi
 > The reading practice uses local Windows objects and does not require Azure PowerShell authentication.
 
 ## Key PowerShell Commands
+
+**Table: PowerShell Commands**
 
 | Command or Syntax | Purpose |
 | --- | --- |
@@ -91,6 +95,8 @@ Complete the following activities in order. Review the associated lecture materi
 > Pipeline order matters. Each stage receives the output of the preceding stage. Get-Member produces descriptions of object members, not the original inventory objects. Standard Get-AzVM inventory output should not be assumed to provide current VM power state.
 
 ## Key Git Commands
+
+**Table: Git Commands**
 
 | Command | Purpose |
 | --- | --- |

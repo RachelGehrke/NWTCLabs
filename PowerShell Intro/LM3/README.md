@@ -26,6 +26,8 @@ The development environment and workflow established in this module will support
 
 Complete the following activities in order. Review the associated lecture materials and assigned reading in Canvas.
 
+**Table: Module Activities**
+
 | Activity | Description |
 | --- | --- |
 | [Guided Practice](guided-practice.md) | Establish your development environment, create and revise your first script, practice Git workflows, connect to Azure, and investigate AI-generated information. |
@@ -42,6 +44,8 @@ Complete the following activities in order. Review the associated lecture materi
 - Review the course AI Usage Guide and complete the assigned reading before beginning the reading practice.
 
 ## Key PowerShell Commands
+
+**Table: PowerShell Commands**
 
 | Command or Syntax | Purpose |
 | --- | --- |
@@ -61,6 +65,8 @@ Complete the following activities in order. Review the associated lecture materi
 | `.\LM3\lm3-lecture.ps1` | Executes the guided practice script from the repository root in PowerShell on Windows. |
 
 ## Key Git Commands
+
+**Table: Git Commands**
 
 | Command | Purpose |
 | --- | --- |

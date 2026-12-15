@@ -234,6 +234,8 @@ All required technical evidence is available in GitHub and no intended changes r
 
 ## Troubleshooting
 
+**Table: Troubleshooting**
+
 | Issue | Suggested action |
 |---|---|
 | Script not found | Verify `Get-Location`, filename, and relative path. |
@@ -267,6 +269,8 @@ Professional scripting is an iterative process: build, run, verify, and commit. 
 ---
 
 ## Changelog
+
+**Table: Document revision history**
 
 | Version | Date | Author | Changes |
 |---|---|---|---|

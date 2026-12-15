@@ -277,6 +277,8 @@ In **LM1 → Commands**, record `Get-Command` and `Get-Help` along with a brief 
 
 ## Troubleshooting
 
+**Table: Troubleshooting**
+
 | Issue | What to check |
 | --- | --- |
 | Unable to access Azure | Confirm your assigned tenant, NWTC account, and MFA. Refer to Canvas. |
