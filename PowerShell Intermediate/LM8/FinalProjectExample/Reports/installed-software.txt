@@ -1,0 +1,19 @@
+INSTALLED SOFTWARE REPORT
+Computer: ABT248STF18739A
+Date: 12/03/2026 12:40:10
+
+DisplayName                                                    DisplayVersion  
+-----------                                                    --------------  
+Cisco Packet Tracer 9.0.1 64Bit                                9.0.1.858       
+Configuration Manager Client                                   5.00.9146.1000  
+Google Chrome                                                  158.0.8127.89   
+Microsoft 365 Apps for enterprise - en-us                      16.0.20527.20194
+Microsoft OneDrive                                             26.212.1029.0006
+Microsoft Policy Platform                                      68.1.9099.1053  
+Microsoft Teams Meeting Add-in for Microsoft Office            1.26.27102      
+Microsoft Visual C++ 2022 X64 Additional Runtime - 14.50.35719 14.50.35719     
+Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.50.35719    14.50.35719     
+Microsoft Windows Application Compatibility Fix Database                       
+
+
+
